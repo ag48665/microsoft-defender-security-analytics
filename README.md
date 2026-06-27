@@ -84,7 +84,7 @@ The Power BI dashboard includes:
 
 ## Sample Dashboard
 
-![Dashboard](powerbi/dashboard_screenshots/dashboard.png)
+![Dashboard](powerbi/dashboard_screenshots/dashboard_screenshot.png)
 
 ---
 
