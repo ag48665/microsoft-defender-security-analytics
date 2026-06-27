@@ -1,0 +1,8 @@
+event_type,count
+Malware Detected,1499
+Ransomware Activity,1446
+Successful Login,1438
+Failed Login,1427
+Firewall Alert,1406
+USB Connected,1393
+Phishing Attempt,1391
